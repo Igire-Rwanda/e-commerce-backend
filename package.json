@@ -5,8 +5,8 @@
   "main": "server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev-server": " nodemon --exec babel-node ./server.js",
-    "start": "node server.js"
+    "dev-server": "node init &&  nodemon --exec babel-node ./server.js",
+    "start": "node init && node server.js"
   },
   "repository": {
     "type": "git",
